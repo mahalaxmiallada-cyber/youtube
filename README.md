@@ -1,4 +1,4 @@
-# YouTube Video Downloader
+# YouTube Automated Transcript Categorizer and Summarizer Using Generative AI
 
 A simple Python application that downloads YouTube videos using the Pytube library.
 
